@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- LCD screen -->
+    <path android:fillColor="#2A2E20" android:pathData="M30,24 L78,24 L78,72 L30,72 Z" />
+    <path android:fillColor="#9EA873" android:pathData="M33,27 L75,27 L75,69 L33,69 Z" />
+    <!-- falling brick cells -->
+    <path android:fillColor="#1B211A" android:pathData="M44,31 L51,31 L51,38 L44,38 Z" />
+    <path android:fillColor="#1B211A" android:pathData="M52,31 L59,31 L59,38 L52,38 Z" />
+    <path android:fillColor="#1B211A" android:pathData="M52,39 L59,39 L59,46 L52,46 Z" />
+    <path android:fillColor="#1B211A" android:pathData="M60,39 L67,39 L67,46 L60,46 Z" />
+    <!-- stack at bottom -->
+    <path android:fillColor="#1B211A" android:pathData="M36,61 L43,61 L43,68 L36,68 Z" />
+    <path android:fillColor="#1B211A" android:pathData="M44,61 L51,61 L51,68 L44,68 Z" />
+    <path android:fillColor="#1B211A" android:pathData="M60,61 L67,61 L67,68 L60,68 Z" />
+    <path android:fillColor="#1B211A" android:pathData="M36,53 L43,53 L43,60 L36,60 Z" />
+    <!-- buttons -->
+    <path android:fillColor="#E5533D" android:pathData="M40,82 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <path android:fillColor="#E5533D" android:pathData="M68,82 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+</vector>
